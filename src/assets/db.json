@@ -1,0 +1,204 @@
+{
+    "mcas":[
+        {
+            "candidate_name":"mercy Wanjiku",
+            "party_name":"chame cha wamama",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"jaulis Wanjiku",
+            "party_name":" kanu",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"kimani ndegwa ",
+            "party_name":"maendemaende",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"fred kongoi",
+            "party_name":"chama cha ngoliathi",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"hilary Ndegwa",
+            "party_name":"sisi kwa sisi",
+            "votes":0
+
+        }
+    ],
+    "mps":[
+          {
+            "candidate_name":"Desmond outo",
+            "party_name":"chame cha wamama",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"Dennis mwemi",
+            "party_name":" kanu",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"lilian ndegwa ",
+            "party_name":"maendemaende",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"fred kongoi",
+            "party_name":"chama cha ngoliathi",
+            "votes":0
+
+        }
+    ],
+    "women":[
+        {
+            "candidate_name":"mercy Wamaitha",
+            "party_name":"chame cha wamama",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"daina Wanjiku",
+            "party_name":" kanu",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"purii ndegwa ",
+            "party_name":"maendemaende",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"Truphena wamae",
+            "party_name":"chama cha ngoliathi",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"shakira damari",
+            "party_name":"sisi kwa sisi",
+            "votes":0
+
+        }
+
+    ],
+    "senetors" :[
+         {
+            "candidate_name":"John Stone Kamau",
+            "party_name":" pcc",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"lilian Owiny ",
+            "party_name":"maendemaende",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"Jack mtemi kongoi",
+            "party_name":"chama cha ngoliathi",
+            "votes":0
+        },
+         {
+            "candidate_name":"Bifoli Wa koli",
+            "party_name":" kanu",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"Wimaa barasa ",
+            "party_name":"maendemaende",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"fred kongoi",
+            "party_name":"chama cha ngoliathi",
+            "votes":0
+        }
+
+    ],
+    "governors" :[
+         {
+            "candidate_name":"Wamauua Kamau",
+            "party_name":" pcc",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"Chemi Chemi Owiny ",
+            "party_name":"maendemaende",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"Darsan Ketumo",
+            "party_name":"chama cha ngoliathi",
+            "votes":0
+        },
+         {
+            "candidate_name":"estaer Sinyolita",
+            "party_name":" kanu",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"Baba na Mama ",
+            "party_name":"maendemaende",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"kuku bagia ",
+            "party_name":"chama cha ngoliathi",
+            "votes":0
+        }
+
+    ],
+    "presidents" :[
+         {
+            "candidate_name":"Sebastian Oyugi",
+            "party_name":" Mama WaNgipo",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"lilian Owiny ",
+            "party_name":"maendemaende",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"Milka Kasipul",
+            "party_name":"Farasi Wawili",
+            "votes":0
+        },
+         {
+            "candidate_name":"Bill Something",
+            "party_name":" kanu",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"Nalira Mwenyewe ",
+            "party_name":"maendemaende",
+            "votes":0
+
+        },
+        {
+            "candidate_name":"Antoino Kwisha",
+            "party_name":"chama cha ngoliathi",
+            "votes":0
+        }
+
+    ]
+}
